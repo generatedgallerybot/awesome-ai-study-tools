@@ -41,6 +41,7 @@ AI is transforming how students learn. This list collects the best AI-powered to
 - [PrepAI](https://www.prepai.io/) - Generates practice questions (MCQ, short answer, true/false) from any text or document.
 - [Questgen](https://www.questgen.ai/) - AI question generator for educators and students — creates quizzes from any content.
 - [Revisely](https://revisely.com/) - AI-powered revision tool that generates flashcards and quizzes from your study materials.
+- [Cotton](https://www.heycotton.app/for/students) - Chrome side-panel AI study assistant that reads open PDFs, slides, and course portals to explain concepts, build study guides, and track deadlines.
 
 ## AI Tutors
 
@@ -74,3 +75,56 @@ Contributions welcome! Please open an issue or submit a PR. Make sure tools are:
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
