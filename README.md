@@ -55,6 +55,7 @@ AI is transforming how students learn. This list collects the best AI-powered to
 - [Otter.ai](https://otter.ai/) - AI meeting and lecture transcription with automated summaries, action items, and searchable notes.
 - [AudioPen](https://audiopen.ai/) - Turn rambling voice notes into clean, structured text using AI. Great for capturing lecture thoughts.
 - [Mem](https://get.mem.ai/) - AI-powered note-taking app that self-organizes and surfaces relevant notes when you need them.
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## All-in-One Platforms
 
