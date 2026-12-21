@@ -49,6 +49,8 @@ AI is transforming how students learn. This list collects the best AI-powered to
 - [Synthesis Tutor](https://www.synthesis.is/) - AI math tutor with adaptive problem sets and real-time feedback for K-12 students.
 - [Elicit](https://elicit.com/) - AI research assistant that helps find, summarize, and synthesize academic papers.
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - An MIT-licensed tutor skill and self-hosted study-path app with source quotes and permission-gated actions; own-material generation requires API keys.
 ## Note Taking
 
 - [Notion AI](https://www.notion.so/product/ai) - AI writing assistant built into Notion. Summarize notes, generate outlines, brainstorm, and extract action items.
