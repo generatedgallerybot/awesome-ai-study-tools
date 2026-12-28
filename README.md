@@ -61,6 +61,7 @@ AI is transforming how students learn. This list collects the best AI-powered to
 - [Quizlet Plus](https://quizlet.com/plus) - Premium tier with AI-powered custom practice tests, expert solutions, and enhanced study modes.
 - [Brainscape](https://www.brainscape.com/) - Adaptive flashcard platform using Confidence-Based Repetition for optimized learning.
 - [RemNote](https://www.remnote.com/) - Knowledge management tool combining note-taking, flashcards, and spaced repetition in one app.
+- [Lingo Arena](https://lingo-arena.com/) - AI-powered language learning app for English, French (CEFR A1-C2) and Japanese (JLPT N5-N1) with level-matched vocabulary and grammar practice, listening, speaking, reading and writing exercises, and real-time conversation by text or voice with corrections.
 
 ---
 
